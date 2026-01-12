@@ -1,0 +1,3273 @@
+
+
+body {
+  background: #fff;
+  color: #111;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  height: 64px;
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  font-family: Arial, Helvetica, sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+
+/* LOGO AREA */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 260px;
+  /* ⬅️ pushes navbar to the right */
+  flex-shrink: 0;
+}
+
+
+/* TED LOGO */
+.ted-logo {
+  font-size: 28px;
+  font-weight: 900;
+  color: #e62b1e;
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+/* TAGLINE */
+.ted-tagline {
+  font-size: 13px;
+  color: #756b6b;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-left: 380px;
+}
+
+/* NAV LINKS */
+.nav a {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #555252;
+  text-decoration: none;
+  position: relative;
+
+
+}
+
+/* MEMBERSHIP BUTTON */
+.membership-btn {
+  background: #d8190c;
+  color: #fff !important;
+  padding: 12px 12px;
+  font-size: 2s4px;
+  font-weight: 800;
+  border-radius: 6px;
+}
+
+/* RIGHT ACTIONS */
+.right-actions {
+  margin-left: auto;
+}
+
+.search-icon {
+  font-size: 24px;
+  color: #111;
+  cursor: pointer;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #111;
+  transition: width 0.2s ease;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+.membership-btn::after {
+  display: none;
+}
+
+/* ===== TED MOBILE HEADER ===== */
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+/* Hide mobile header by default */
+.mobile-header {
+  display: none;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+  .header {
+    display: none; /* hide desktop header */
+  }
+
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background: #fff;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    width: 26px;
+    height: 2px;
+    background: #000;
+    position: relative;
+  }
+
+  .hamburger::before,
+  .hamburger::after {
+    content: "";
+    position: absolute;
+    width: 26px;
+    height: 2px;
+    background: #000;
+    left: 0;
+  }
+
+  .hamburger::before { top: -8px; }
+  .hamburger::after { top: 8px; }
+
+  /* TED logo */
+  .logo {
+    font-size: 36px;
+    font-weight: 900;
+    color: #e62b1e;
+    text-decoration: none;
+    letter-spacing: -1px;
+  }
+
+  /* SIGN IN */
+  .signin {
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+    text-decoration: none;
+  }
+}
+
+
+
+
+/* HERO SECTION */
+.hero {
+  background: #ffffff;
+  padding: 60px 40px;
+  border-bottom: 1px solid #e6e6e6;
+  max-width: 1200px;
+  margin: auto;
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 24px;
+}
+
+.hero-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+/* TEXT */
+.hero-text {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hero-text p:first-child {
+  color: #e62b1e;
+  /* TED red */
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 {
+  font-size: 20px;
+  /* reduced */
+  line-height: 1.25;
+  margin-bottom: 16px;
+  color: #000;
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.hero-text p {
+  font-size: 16px;
+  /* reduced */
+  line-height: 1.6;
+  color: #444;
+  max-width: 520px;
+  font-size: 16px;
+  color: #0f0f0f;
+  margin-bottom: 10px;
+}
+
+/* META */
+.hero-meta {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #777;
+}
+
+.hero-meta .speaker {
+  font-weight: 600;
+  color: #837b7b;
+}
+
+/* IMAGE */
+.hero-image {
+  flex: 1;
+  width: 520px;
+  height: 300px;
+  background: #ddd;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  float: right;
+  height: 300px;
+  object-fit: cover;
+}
+
+.tag {
+  font-size: 12px;
+  font-weight: 600;
+  color: #e62b1e;
+}
+
+.speaker {
+  font-size: 14px;
+  color: #777;
+}
+
+/* ============================= */
+/* MOBILE HERO – IMAGE ONLY */
+/* ============================= */
+@media (max-width: 768px) {
+
+  /* Remove padding & borders */
+  .hero {
+    padding: 0;
+    margin: 0;
+    border: none;
+    max-width: 100%;
+  }
+
+  .hero-main {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* HIDE ALL TEXT ON MOBILE */
+  .hero-text {
+    display: none;
+  }
+
+  /* IMAGE FULL WIDTH */
+  .hero-image {
+    width: 100%;
+    height: 70vh;
+    min-height: 420px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* SLIDER FEEL (image only slides) */
+  .hero-slider {
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* Remove desktop float */
+  .hero-image img {
+    float: none;
+  }
+}
+
+
+.trending-section {
+  padding: 40px 80px;
+  background: #fff;
+  margin-top: 32px;
+  padding-top: 32px;
+  margin-bottom: 24px;
+  /* reduce this */
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+/* card base */
+.card {
+  padding: 10px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+/* vertical line between cards */
+.card:not(:nth-child(4n)) {
+  border-right: 1px solid #e6e6e6;
+}
+
+/* remove bottom line on last row */
+.card:nth-last-child(-n + 4) {
+  border-bottom: none;
+}
+
+.thumb {
+  position: relative;
+  overflow: hidden;
+
+}
+
+.thumb img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 6px;
+
+}
+
+.category {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #e62b1e;
+  /* TED red */
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 6px 0 8px;
+  line-height: 1.3;
+}
+
+.meta {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.thumb img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+
+}
+
+.video-thumb {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  /* adjust if needed */
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.video-thumb img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* Hover zoom like TED */
+.video-thumb:hover img {
+  transform: scale(1.05);
+}
+
+/* Duration badge */
+.video-thumb .duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  letter-spacing: 0.5px;
+}
+
+
+
+/* DISCOVER BAR */
+.discover-bar {
+  background: #0f0f0f;
+  padding: 32px 0;
+  /* slightly slimmer like TED */
+  width: 100%;
+}
+
+/* INNER CONTAINER */
+.discover-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 72px;
+  /* 👈 pushes content right */
+  padding-right: 32px;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+/* TITLE */
+.discover-title {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* TAGS */
+.discover-tags {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-top: 2px;    /* aligns vertically like TED */
+}
+
+.discover-tags::-webkit-scrollbar {
+  display: none;
+}
+
+/* TAG */
+.tag {
+  background: #2a2d3a;
+  color: #cfd6ff;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-radius: 4px;
+}
+
+.tag:hover {
+  background: #3a3e52;
+}
+
+.tag.active {
+  background: #3f4360;
+  color: #ffffff;
+}
+
+/* SEE ALL */
+.tag.see-all {
+  background: transparent;
+  color: #bfc4ff;
+  font-weight: 600;
+}
+
+/* ✅ MOBILE */
+@media (max-width: 768px) {
+  .discover-inner {
+    padding: 0 20px;
+    gap: 20px;
+  }
+
+  .discover-title {
+    font-size: 22px;
+  }
+
+  .tag {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}
+
+/* SECTION */
+.popular-section {
+  background: #ffffff;
+  /* NO GREY */
+  padding: 60px 0;
+}
+
+/* CONTAINER */
+.popular-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* TEXT */
+.popular-text {
+  flex: 1;
+}
+
+.popular-text h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  padding-right: 0%;
+  color: #000;
+}
+
+.popular-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  max-width: 520px;
+  margin-bottom: 28px;
+}
+
+
+/* BUTTON */
+.watch-btn {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.watch-btn:hover {
+  background: #222;
+}
+
+.popular-image {
+  flex: 2;
+  /* make image column bigger */
+}
+
+.popular-image img {
+  width: 100%;
+  max-width: none;
+  height: auto;
+
+  display: block;
+}
+/* MOBILE VIEW – TED STYLE */
+@media (max-width: 768px) {
+
+  .popular-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  /* IMAGE FIRST */
+  .popular-image {
+    order: 1;
+    width: 100%;
+  }
+
+  .popular-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+  }
+
+  /* TEXT BELOW IMAGE */
+  .popular-text {
+    order: 2;
+  }
+
+  .popular-text h2 {
+    font-size: 22px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+
+  .popular-text p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    color: #333;
+  }
+
+  .watch-btn {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .ads-support-text {
+    display:none;
+  }
+}
+
+.ads-support-text {
+  text-align: center;
+  font-size: 13px;
+  color: #8a8a8a;
+  margin: 30px 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  padding: auto;
+}
+
+.recommended {
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  margin: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 4px;
+}
+
+.recommended-grid {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr;
+  gap: 40px;
+}
+
+.card-medium,
+.card-list {
+  border-left: 1px solid #d1d1d1;
+  padding-left: 16px;
+}
+
+.list-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* remove line after last card */
+.list-item:last-child {
+  border-bottom: none;
+}
+
+/* VIDEO COVER */
+.video-cover {
+  position: relative;
+  display: block;
+}
+
+.video-cover img {
+  width: 100%;
+  height: auto;
+
+  display: block;
+}
+
+.duration {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 6px;
+
+}
+
+/* TEXT */
+.category {
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.technology {
+  color: #e62b1e;
+}
+
+.storytelling {
+  color: #e62b1e;
+}
+
+.education {
+  color: #e62b1e;
+}
+
+.business {
+  color: #e62b1e;
+}
+
+.climate {
+  color: #e62b1e;
+}
+
+.title {
+  margin: 8px 0;
+}
+
+.desc,
+.meta {
+  font-size: 14px;
+  color: #555;
+}
+
+/* RIGHT LIST */
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.list-item h5 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+.list-item .meta {
+  font-size: 12px;
+  color: #666;
+}
+
+/* =============================== */
+/* TED MOBILE – RECOMMENDED LIST */
+/* =============================== */
+@media (max-width: 768px) {
+
+  .recommended {
+    padding: 0 16px;
+  }
+
+  .section-title {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 24px 0 16px;
+    border-top: 1px solid #e6e6e6;
+    padding-top: 16px;
+  }
+
+  /* ONE COLUMN */
+  .recommended-grid {
+    display: block;
+  }
+
+  /* HIDE IMAGES ON MOBILE */
+  .video-cover,
+  .card-large img,
+  .card-medium img {
+    display: none;
+  }
+
+  .duration {
+    display: none;
+  }
+
+  /* RESET CARDS */
+  .card-large,
+  .card-medium,
+  .card-list {
+    padding: 0;
+    margin: 0;
+    border: none;
+  }
+
+  /* LIST ITEM STYLE (TED) */
+  .card-large,
+  .card-medium,
+  .list-item {
+    padding: 16px 0;
+    border-bottom: 1px solid #e6e6e6;
+  }
+
+  /* CATEGORY */
+  .category {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e62b1e;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+
+  /* TITLE */
+  .card-large .title,
+  .card-medium .title,
+  .list-item h5 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 6px;
+    color: #000;
+  }
+
+  /* META */
+  .meta {
+    font-size: 14px;
+    color: #777;
+  }
+}
+
+
+.newest {
+  max-width: 1200px;
+  margin: 10px auto;
+  font-family: Arial, sans-serif;
+}
+
+.newest-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.newest-header h2 {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.browse-link {
+  font-size: 13px;
+  color: #666;
+  text-decoration: none;
+}
+
+.newest-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.newest-card h4 {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+.video-thumb {
+  position: relative;
+}
+
+.video-thumb img {
+  width: 100%;
+
+}
+
+.duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  font-size: 11px;
+  padding: 3px 6px;
+
+}
+
+.category {
+  color: #e62b1e;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+
+  /* CARD WRAPPER */
+  .newest-item {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  /* IMAGE */
+  .newest-thumb {
+    position: relative;
+  }
+
+  .newest-thumb img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+  }
+
+  /* DURATION */
+  .duration {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: #000;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+
+  /* TED / TEDED BADGE */
+  .teded-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e62b1e;
+    color: #fff;
+    font-size: 11px;
+    padding: 6px 7px;
+    border-radius: 50%;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  /* TEXT BLOCK */
+  .newest-content {
+    padding-top: 12px;
+  }
+
+  /* CATEGORY */
+  .category {
+    color: #e62b1e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  /* TITLE (pixel tuned) */
+  .newest-content h3 {
+    font-size: 21px;
+    line-height: 1.32;
+    font-weight: 700;
+    margin: 0 0 6px;
+  }
+
+  /* META */
+  .meta {
+    font-size: 14px;
+    color: #6b6b6b;
+  }
+
+  /* TAP FEEDBACK (TED STYLE) */
+  .newest-item:active {
+    background: #f5f5f5;
+  }
+}
+@media (max-width: 768px) {
+
+  /* CARD WRAPPER */
+  .newest-item {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  /* IMAGE */
+  .newest-thumb {
+    position: relative;
+  }
+
+  .newest-thumb img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+  }
+
+  /* DURATION */
+  .duration {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: #000;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+
+  /* TED / TEDED BADGE */
+  .teded-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e62b1e;
+    color: #fff;
+    font-size: 11px;
+    padding: 6px 7px;
+    border-radius: 50%;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  /* TEXT BLOCK */
+  .newest-content {
+    padding-top: 12px;
+  }
+
+  /* CATEGORY */
+  .category {
+    color: #e62b1e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  /* TITLE (pixel tuned) */
+  .newest-content h3 {
+    font-size: 21px;
+    line-height: 1.32;
+    font-weight: 700;
+    margin: 0 0 6px;
+  }
+
+  /* META */
+  .meta {
+    font-size: 14px;
+    color: #6b6b6b;
+  }
+
+  /* TAP FEEDBACK (TED STYLE) */
+  .newest-item:active {
+    background: #f5f5f5;
+  }
+}
+
+
+.popular {
+  max-width: 1200px;
+  margin: 10px auto;
+  margin-bottom: 0;
+  font-family: Arial, sans-serif;
+  border-top: 1px solid #080808;
+  padding-top: 10px;
+
+}
+
+.popular-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.popular-header h2 {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.popular-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.popular-card h4 {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+.video-thumb {
+  position: relative;
+}
+
+.video-thumb img {
+  width: 100%;
+
+}
+
+.duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 6px;
+
+}
+
+.category {
+  color: #e62b1e;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #180101;
+}
+
+.meta a {
+  color: #000;
+  text-decoration: none;
+}
+
+.meta a:hover {
+  text-decoration: underline;
+}
+
+.browse-link {
+  font-size: 13px;
+  color: #000000;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+
+/* ===================== */
+/* SECTION */
+/* ===================== */
+.podcast {
+  width: 100%;
+  background: #fff;
+  padding: 80px 24px;
+}
+
+/* ===================== */
+/* GRID */
+/* ===================== */
+.podcast-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr; /* Mobile default */
+  align-items: center;
+  gap: 48px;
+}
+
+/* ===================== */
+/* IMAGE */
+/* ===================== */
+.podcast-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===================== */
+/* CONTENT */
+/* ===================== */
+.podcast-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.podcast-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 24px;
+  max-width: 460px;
+}
+
+/* ===================== */
+/* BUTTON */
+/* ===================== */
+.podcast-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #000;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 2px;
+}
+
+/* ===================== */
+/* DESKTOP LAYOUT */
+/* ===================== */
+@media (min-width: 992px) {
+  .podcast-container {
+    grid-template-columns: 1fr 1.2fr; /* Text left, image right */
+    gap: 64px;
+  }
+
+  .podcast-image {
+    height: 360px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  /* Container stack */
+  .podcast-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  /* IMAGE FIRST */
+  .podcast-image {
+    order: -1;
+  }
+
+  .podcast-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  /* CONTENT */
+  .podcast-content {
+    padding: 0 4px;
+  }
+
+  /* CATEGORY (TED RED) */
+  .podcast-content .category,
+  .podcast-content h6 {
+    color: #e62b1e;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  /* TITLE */
+  .podcast-content h2 {
+    font-size: 26px;
+    line-height: 1.25;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #111;
+  }
+
+  /* DESCRIPTION / META */
+  .podcast-content p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #555;
+    margin-bottom: 16px;
+  }
+
+  /* BUTTON — TED STYLE */
+  .podcast-btn {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+
+  /* OPTIONAL: SECTION SEPARATOR FEEL */
+  .podcast {
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 32px;
+    margin-bottom: 32px;
+  }
+}
+
+
+.trending {
+  max-width: 1200px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+
+/* TOP LINE */
+.trending-header {
+  
+  padding-top: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #030303;
+  position: relative;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+}
+
+/* TITLE + TEXT */
+.trending-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.trending-title {
+  font-size: 80px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.trending-text p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #000000;
+  max-width: 420px;
+  margin-bottom: 10px;
+}
+
+/* IMAGE */
+.trending-image img {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .trending-top {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 16px; /* ✅ adds left & right spacing */
+  }
+
+  .trending-title {
+    font-size: 36px;
+  }
+}
+@media (max-width: 600px) {
+  .trending {
+    padding: 0 16px;
+  }
+
+  .trending-top {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+
+/* SECTION */
+.ai-learn-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* equal columns */
+  gap: 5px;
+  margin: 80px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* LEFT CONTENT */
+.ai-left {
+  flex: 1;
+  max-width: 520px;
+}
+
+.ai-left .category {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.ai-left h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.ai-left .desc {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.ai-left .meta {
+  font-size: 14px;
+  color: #666;
+}
+
+/* RIGHT SIDE */
+.ai-right {
+  display: flex;
+  gap: 20px;
+  grid-column: auto;
+}
+
+/* VIDEO CARD */
+.video-card {
+  flex: 1;
+}
+
+.thumb {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.thumb img {
+  width: 100%;
+  display: block;
+}
+
+.time {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 6px;
+}
+
+.v-category {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.video-card h4 {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.video-card .meta {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ================================ */
+/* AI LEARN – MOBILE VIEW FIX */
+/* ================================ */
+@media (max-width: 768px) {
+
+  .ai-learn-section {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    gap: 24px;
+  }
+
+  /* LEFT MAIN ARTICLE */
+  .ai-left {
+    padding: 0;
+  }
+
+  .ai-left .category {
+    color: #e62b1e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+
+  .ai-left h2 {
+    font-size: 22px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+  }
+
+  .ai-left .desc {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+
+  .ai-left .meta {
+    font-size: 14px;
+    color: #777;
+  }
+
+  /* RIGHT VIDEO LIST */
+  .ai-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .video-card {
+    display: flex;
+    gap: 14px;
+    padding-top: 16px;
+    border-top: 1px solid #e6e6e6;
+  }
+
+  /* TEXT CONTENT */
+  .video-card h4 {
+    font-size: 16px;
+    line-height: 1.35;
+    margin: 4px 0;
+  }
+
+  .video-card .v-category {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e62b1e;
+    letter-spacing: 1px;
+  }
+
+  .video-card .meta {
+    font-size: 13px;
+    color: #777;
+  }
+
+  /* THUMB IMAGE RIGHT */
+  .video-card .thumb {
+    width: 120px;
+    height: 72px;
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  .video-card .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* DURATION BADGE */
+  .video-card .time {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    background: rgba(0,0,0,0.85);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 2px;
+  }
+
+}
+
+
+.section.teded-content {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.section.teded-section {
+  margin-top: 6px;
+  margin-bottom: 12px;
+  padding-top: 0;
+  padding-bottom: 8px;
+}
+
+.teded-header {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.teded-header h2 {
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.teded-text p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.browse-link {
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: default;
+  /* NOT a button */
+}
+
+.teded-thumbnail {
+  position: relative;
+  margin-top: 40px;
+}
+
+.teded-thumbnail img {
+  width: 100%;
+  display: block;
+}
+
+.teded-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #e62b1e;
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 14px;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+.teded-grid {
+  margin-top: 0px;
+  margin-bottom: 12px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 40px;
+}
+
+.category {
+  font-size: 12px;
+  font-weight: 700;
+  color: #b50909;
+  letter-spacing: 0.5px;
+}
+
+.teded-main h3 {
+  font-size: 28px;
+  margin: 8px 0;
+}
+
+.teded-side {
+  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.side-card h4 {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+
+.desc {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.meta {
+  font-size: 13px;
+  color: #666;
+  margin-top: 10px;
+}
+
+
+.thumb {
+  position: relative;
+}
+
+.thumb img {
+  width: 100%;
+  display: block;
+}
+
+.time {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+}
+
+
+@media (max-width: 768px) {
+
+  /* GRID → COLUMN */
+  .teded-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  /* MAIN CONTENT */
+  .teded-main {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  /* HIDE LONG DESCRIPTION ON MOBILE */
+  .teded-main .desc {
+    display: none;
+  }
+
+  /* SIDE LIST */
+  .teded-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* EACH SIDE CARD → ROW */
+  .side-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  /* TEXT LEFT */
+  .side-card .content {
+    flex: 1;
+  }
+
+  /* IMAGE RIGHT */
+  .side-card .thumb {
+    width: 110px;
+    height: 72px;
+    flex-shrink: 0;
+    position: relative;
+  }
+
+  .side-card .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  /* CATEGORY */
+  .category {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e62b1e;
+    letter-spacing: .5px;
+  }
+
+  /* TITLES */
+  .teded-main h3,
+  .side-card h4 {
+    font-size: 18px;
+    line-height: 1.3;
+    margin: 6px 0;
+  }
+
+  /* META */
+  .meta {
+    font-size: 13px;
+    color: #6b6b6b;
+  }
+}
+
+
+.section.psychology-banner {
+  margin-top: 0rem;
+  padding-top: 0px;
+}
+
+.psychology-header {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+
+.psychology-header h2 {
+  font-size: 56px;
+  font-weight: 700;
+  margin: 0;
+  color: #111;
+}
+
+.psychology-text p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  max-width: 520px;
+  margin-bottom: 8px;
+}
+
+.psychology-image {
+  position: relative;
+}
+
+.psychology-image img {
+  width: 100%;
+  display: block;
+}
+/* ============================== */
+/* PSYCHOLOGY SECTION – MOBILE */
+/* ============================== */
+@media (max-width: 768px) {
+
+  .psychology-banner {
+    padding: 32px 16px 40px;
+  }
+
+  /* HEADER */
+  .psychology-header {
+    display: block;
+    margin-bottom: 24px;
+  }
+
+  .psychology-header h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: #000;
+  }
+
+  .psychology-text p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #6b6b6b;
+    margin-bottom: 0;
+    max-width: 100%;
+  }
+
+  /* HIDE BROWSE LINK (NOT IN IMAGE) */
+  .browse-link {
+    display: none;
+  }
+
+  /* IMAGE WRAPPER */
+  .psychology-image {
+    position: relative;
+    margin-top: 28px;
+  }
+
+  .psychology-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+  }
+
+  /* TED-ED LOGO BADGE */
+  .teded-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #fff;
+    color: #000;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 8px;
+    border-radius: 50%;
+    line-height: 1.1;
+    text-align: center;
+  }
+
+  .teded-badge::after {
+    content: "Educator\nTalks";
+    display: block;
+    font-size: 9px;
+    font-weight: 500;
+  }
+
+  /* DURATION BADGE */
+  .psychology-image::after {
+    content: "5 MIN";
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(0,0,0,0.85);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 4px;
+  }
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+}
+
+/* REMOVE GAP ABOVE PSYCHOLOGY SECTION */
+.ted-psychology {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+
+.ted-psy-banner {
+  max-width: 1200px;
+  margin: 48px auto;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+
+}
+
+.ted-psy-banner img {
+  width: 100%;
+  display: block;
+  margin-bottom: 32px;
+}
+
+/* GRID */
+.ted-psy-grid {
+  max-width: 1200px;
+  margin: 24px auto;
+  /* TOP | LEFT-RIGHT | BOTTOM */
+  padding: 24px auto;
+  display: grid;
+  grid-template-columns: 2fr 1.3fr;
+  gap: 34px;
+  margin-top: -130px;
+  padding-top: -130px;
+
+}
+
+.ted-psy-main h2 {
+  margin-top: 0;        /* key fix */
+  margin-bottom: 12px;
+  font-size: 34px;
+  line-height: 1.3;
+}
+
+
+.ted-desc {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.ted-meta {
+  font-size: 14px;
+  color: #777;
+}
+
+.ted-tag {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #e62b1e;
+
+}
+
+/* RIGHT SIDE → HORIZONTAL */
+.ted-psy-side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* CARDS */
+.ted-video-card h4 {
+  font-size: 15px;
+  line-height: 1.4;
+  margin: 8px 0 6px;
+}
+
+.ted-video-card .ted-tag {
+  font-size: 11px;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.thumb {
+  position: relative;
+  overflow: hidden;
+
+}
+
+.thumb img {
+  width: 100%;
+  display: block;
+}
+
+.duration {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+/* =============================== */
+/* PSYCHOLOGY SECTION – MOBILE */
+/* =============================== */
+@media (max-width: 768px) {
+
+  .ted-psychology {
+    padding: 0 16px 40px;
+  }
+
+  /* BANNER IMAGE */
+  .ted-psy-banner img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+
+  /* GRID → COLUMN */
+  .ted-psy-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  /* MAIN CONTENT */
+  .ted-psy-main h2 {
+    font-size: 26px;
+    line-height: 1.25;
+    margin: 8px 0 12px;
+  }
+
+  .ted-desc {
+    display: none; /* TED hides long desc on mobile */
+  }
+
+  .ted-meta {
+    font-size: 14px;
+    color: #6b6b6b;
+  }
+
+  /* SIDE LIST */
+  .ted-psy-side {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ted-video-card {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 14px;
+    padding: 18px 0;
+    border-top: 1px solid #e5e5e5;
+  }
+
+  /* IMAGE */
+  .ted-video-card .thumb {
+    width: 120px;
+    height: 78px;
+    flex-shrink: 0;
+    position: relative;
+  }
+
+  .ted-video-card .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+
+  /* DURATION BADGE */
+  .ted-video-card .duration {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    background: rgba(0,0,0,0.85);
+    color: #fff;
+    font-size: 11px;
+    padding: 4px 6px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+
+  /* TEXT */
+  .ted-video-card h4 {
+    font-size: 17px;
+    line-height: 1.3;
+    margin: 6px 0 8px;
+  }
+
+  .ted-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e62b1e;
+    letter-spacing: .5px;
+  }
+}
+
+
+.trending-section {
+  margin-bottom: 20px !important;
+}
+
+.trending-section {
+  padding: 40px 80px;
+  background: #fff;
+  margin-top: 32px;
+  padding-top: 12px;
+  margin-bottom: 24px;
+  /* reduce this */
+}
+.trending { 
+  font-size: 20px;
+  font-weight: 200;
+  padding-bottom: 14px;
+  border-top: #000 1px solid;
+  padding-top: 12px;
+}
+
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 30px;
+}
+
+.trend-card {
+  display: flex;
+  gap: 20px;
+  padding: 22px;
+  background: #f4f5f6;
+}
+
+.trend-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+  min-width: 30px;
+}
+
+.trend-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 6px 0 6px;
+}
+
+.trend-content p {
+  font-size: 14px;
+  color: #000000;
+}
+
+.trend-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: #e62b1e;
+  letter-spacing: 0.5px;
+}
+
+/* ================== TABLET ================== */
+@media (max-width: 900px) {
+  .trending-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ================== MOBILE ================== */
+@media (max-width: 600px) {
+  .trending-section {
+    padding: 24px 16px;
+  }
+
+  .trending-title {
+    font-size: 34px;
+    margin-bottom: 16px;
+  }
+
+  .trending-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .trend-number {
+    font-size: 24px;
+  }
+
+  .trend-content h3 {
+    font-size: 15px;
+  }
+
+  .trend-content p {
+    font-size: 12px;
+  }
+}
+
+
+.ted-hero {
+  background: #111;
+  max-width: 1200px;
+  margin: 24px auto;
+
+}
+
+/* INNER CONTENT */
+.ted-hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+
+  min-height: 340px;
+  padding: 20px 28px;
+  /* equal inner black gap */
+}
+
+
+
+/* LEFT TEXT */
+.ted-hero-text {
+  padding: 50px;
+  padding-left: 50px;
+  padding-bottom: 50px;
+  color: #fff;
+}
+
+
+.ted-hero-text h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.ted-hero-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 420px;
+  margin-bottom: 24px;
+  color: #ddd;
+}
+
+/* BUTTON */
+.ted-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #fff;
+  color: #111;
+  font-size: 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* RIGHT IMAGE */
+.ted-hero-image {
+  height: 100%;
+}
+
+.ted-hero-image img {
+  width: 100%;
+  height: 100%;
+  padding: 50px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 600px) {
+
+  .ted-hero {
+    background-color: #000;
+    padding: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .ted-hero-inner {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* IMAGE ON TOP */
+  .ted-hero-image {
+    width: 100%;
+  }
+
+  .ted-hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* TEXT BELOW IMAGE */
+  .ted-hero-text {
+    padding: 24px 16px 32px;
+    background-color: #000;
+  }
+
+  .ted-hero-text h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #fff;
+  }
+
+  .ted-hero-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cfcfcf;
+    margin-bottom: 28px;
+  }
+
+  /* BUTTON */
+  .ted-btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #000;
+    padding: 14px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+}
+
+
+.ted-countdown {
+  padding: 24px 80px;
+  margin-top: 16px;
+  margin-bottom: 0;
+  padding-bottom: 0%;
+}
+
+.ted-countdown-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #d9d9d9;
+  padding-bottom: 12px;
+  margin-bottom: 36px;
+}
+
+.ted-countdown-top h4 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.ted-countdown-top a {
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+}
+
+/* GRID */
+.ted-countdown-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 0.9fr;
+  gap: 24px;
+}
+
+/* LEFT */
+.ted-item {
+  margin-bottom: 44px;
+}
+
+.ted-tag {
+  color: #e62b1e;
+  font-size: 12px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.ted-left h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.ted-left p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* MIDDLE */
+.ted-middle img {
+  width: 100%;
+  display: block;
+  margin-bottom: 24px;
+}
+
+
+/* RIGHT */
+.ted-right {
+  text-align: center;
+}
+
+.ted-ad-text {
+  font-size: 12px;
+  color: #777;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.ted-right img {
+  width: 100%;
+}
+
+/* =========================================
+   TED SCIENCE / COUNTDOWN — MOBILE VIEW
+   NO HTML CHANGES
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  /* SECTION WRAPPER */
+  .ted-countdown {
+    padding: 20px 16px 32px;
+  }
+
+  /* SECTION TITLE */
+  .ted-countdown > h2,
+  .ted-countdown-top h2 {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+  }
+
+  /* GRID → STACK */
+  .ted-countdown-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  /* FEATURED ITEM */
+  .ted-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* IMAGE */
+  .ted-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  /* CATEGORY TAG */
+  .ted-tag {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #e62b1e;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  /* TITLE */
+  .ted-item h2 {
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 800;
+    color: #111;
+  }
+
+  /* META */
+  .ted-item p {
+    font-size: 14px;
+    color: #6b6b6b;
+  }
+
+  /* SECONDARY ITEMS */
+  .ted-left {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  /* SECOND ITEM IMAGE */
+  .ted-left img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #000000;
+  /* light gray like TED */
+  margin: 0;
+  margin-top: 12px 0;
+  margin-bottom: 24px 0;
+  /* balanced spacing */
+}
+
+
+.podcast-section {
+  border-bottom: none;
+  background: #fff;
+  margin-top: 0;
+  padding-top: 16px;
+  padding-bottom: 32px;
+  padding-left: 64px;
+  padding-right: 64px;
+}
+
+
+@media (max-width: 768px) {
+  .section-divider {
+    margin: 12px 0;
+  }
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 12px;
+}
+
+.section-header h3 {
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.browse-link {
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+}
+
+.browse-link:hover {
+  text-decoration: underline;
+}
+
+.podcast-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding-bottom: 60px;
+
+}
+
+.podcast-card {
+  cursor: pointer;
+}
+
+.thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.thumb.highlight::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid #e62b1e;
+  /* TED red */
+}
+
+.duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: #000;
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 6px;
+}
+
+.category {
+  display: block;
+  margin-top: 12px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.podcast-card h4 {
+  font-size: 16px;
+  margin: 8px 0;
+  line-height: 1.3;
+}
+
+.podcast-card p {
+  font-size: 13px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+
+  /* SECTION SPACING */
+  .podcast-grid {
+    padding: 0 16px;
+  }
+
+  .podcast-card {
+    margin-bottom: 40px;
+  }
+
+  /* =========================
+     IMAGE / ARTWORK
+     ========================= */
+  .podcast-card .thumb {
+    position: relative;
+    width: 100%;
+    margin-bottom: 12px;
+  }
+
+  .podcast-card .thumb img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+  }
+
+  /* DURATION BADGE */
+  .podcast-card .duration {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(0,0,0,0.85);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+
+  /* =========================
+     CATEGORY (RED)
+     ========================= */
+  .podcast-card .category {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #e62b1e; /* TED red */
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  /* =========================
+     TITLE
+     ========================= */
+  .podcast-card h4 {
+    margin: 6px 0 8px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #000;
+  }
+
+  /* =========================
+     META
+     ========================= */
+  .podcast-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b6b6b;
+    line-height: 1.4;
+  }
+
+}
+
+
+
+/* SECTIONS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SECTION */
+.ted-newsletter {
+  background: #0f1b2d;
+  padding: 80px 64px;
+  color: #fff;
+}
+
+/* WRAPPER */
+.ted-wrap {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  gap: 64px;
+}
+
+/* CARDS */
+.ted-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.ted-card {
+  background: transparent;
+}
+
+/* FREQUENCY */
+.freq {
+  font-size: 12px;
+  letter-spacing: 1px;
+  opacity: 0.7;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* IMAGE BLOCK */
+.img {
+  height: 160px;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.img.blue {
+  background: #2b5fd9;
+}
+
+.img.white {
+  background: #fff;
+  color: #000;
+}
+
+.img.purple {
+  background: #6b5cff;
+}
+
+.img.light {
+  background: #e7eef6;
+  color: #000;
+}
+
+.big {
+  font-size: 22px;
+}
+
+.small {
+  font-size: 14px;
+}
+
+.red {
+  color: #e62b1e;
+}
+
+/* CARD TEXT */
+.ted-card h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.ted-card p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+
+/* SELECT BUTTON */
+.ted-card button {
+  padding: 8px 14px;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: white;
+  color: #000000;
+  font-size: 13px;
+  font-weight: bolder;
+  cursor: pointer;
+}
+
+.ted-card button span {
+  margin-left: 75px;
+  font-weight: 200;
+  color: #000;
+}
+
+/* RIGHT SIDE */
+.newsletter-right {
+  max-width: 360px;
+}
+
+.newsletter-right h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.newsletter-right p {
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.newsletter-right input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 4px;
+  border: none;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* SUBSCRIBE BUTTON */
+.subscribe {
+  width: 100%;
+  padding: 12px;
+  background: #e1e4e8;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* FOOT NOTE */
+.newsletter-right small {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.newsletter-right a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* =====================================
+   TED NEWSLETTERS — MOBILE ONLY
+   ===================================== */
+
+@media (max-width: 768px) {
+
+  .ted-newsletter {
+    background: #222;
+    padding: 32px 16px 48px;
+    color: #fff;
+  }
+
+  .ted-wrap {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 32px;
+  }
+
+  /* HEADER TEXT */
+  .newsletter-right h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .newsletter-right p {
+    font-size: 16px;
+    color: #ccc;
+    line-height: 1.5;
+  }
+
+  /* HIDE FORM ON MOBILE (LIKE TED) */
+  .newsletter-right input,
+  .newsletter-right .subscribe,
+  .newsletter-right small {
+    display: none;
+  }
+
+  /* GRID */
+  .ted-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
+  }
+
+  /* CARD */
+  .ted-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* FREQUENCY */
+  .ted-card .freq {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  /* IMAGE BLOCK */
+  .ted-card .img {
+    height: 160px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* COLORS */
+  .img.blue { background: #3d5afe; }
+  .img.white {
+    background: #fff;
+    border: 3px solid #e62b1e;
+  }
+  .img.purple {
+    background: linear-gradient(135deg, #7b4397, #dc2430);
+  }
+  .img.light {
+    background: #c6d4ef;
+  }
+
+  /* IMAGE TEXT */
+  .img .big {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1;
+    color: #fff;
+  }
+
+  .img .big.red { color: #e62b1e; }
+  .img.white .big { color: #000; }
+
+  .img .small {
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  /* CARD TEXT */
+  .ted-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .ted-card p {
+    font-size: 14px;
+    color: #aaa;
+  }
+
+  /* BUTTON */
+  .ted-card button {
+    margin-top: 8px;
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .ted-card button span {
+    font-size: 18px;
+    font-weight: 700;
+  }
+}
+
+/* FOOTER BASE */
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 60px 80px 30px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MAIN GRID */
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+}
+
+/* HEADINGS */
+.footer-section h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* LIST LINKS */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #ccc;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+/* NEWSLETTER */
+.footer-newsletter-text {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.footer-newsletter-desc {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 16px;
+}
+
+.footer-subscribe-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 10px 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.footer-subscribe-btn:hover {
+  background: #e62b1e;
+  color: #fff;
+}
+
+.footer-disclaimer {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.footer-disclaimer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
+/* SOCIAL ICONS */
+.social-links {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.social-icon {
+  color: #fff;
+  opacity: 0.8;
+}
+
+.social-icon:hover {
+  opacity: 1;
+}
+
+/* APP BADGES */
+.app-title {
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.app-badges {
+  display: flex;
+  gap: 14px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.app-badge img {
+  height: 40px;
+}
+
+.store-badge img {
+  height: 42px;
+  /* SAME HEIGHT */
+  width: auto;
+  /* keeps aspect ratio */
+  display: block;
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 50px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a,
+.privacy-preferences {
+  font-size: 13px;
+  color: #ccc;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.footer-links a:hover,
+.privacy-preferences:hover {
+  color: #fff;
+}
+
+.copyright {
+  font-size: 13px;
+  color: #aaa;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+
+/*extra====================================*/
+@media (max-width: 900px) {
+  .teded-section {
+    padding-top: 16px;
+  }
+}
+
+.teded-content {
+  border-top: 1px solid #e2e2e2;
+  font-family: Arial, sans-serif;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  margin-top: 0;
+  padding-top: 8px
+}
+
+.psychology-banner {
+  border-top: 1px solid #e2e2e2;
+  font-family: Arial, sans-serif;
+
+}
+
+.teded-content {
+  margin-bottom: 0;
+  padding-bottom: 8px;
+}
+
+.ted-divider {
+  border-top: 1px solid #e5e5e5;
+  margin-bottom: 16px;
+}
+
+/* CATEGORY */
+.category,
+.v-category {
+  font-size: 12px;
+  font-weight: bold;
+  color: #b30000;
+}
+
+.section {
+  max-width: 1200px;
+  margin: 80px auto;
+  /* SAME as previous section */
+}
+
+.teded-section {
+  border-top: 1px solid #e2e2e2;
+  font-family: Arial, sans-serif;
+  padding-top: 20px;
+}
+
+
+@media (max-width: 600px) {
+
+  .cards,
+  .newest-grid,
+  .popular-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trending-section,
+  .recommended,
+  .newest,
+  .popular {
+    padding: 40px 16px;
+  }
+}
